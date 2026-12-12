@@ -5,7 +5,7 @@
     "stats": {
       "Python": 368155,
       "C++": 144273,
-      "Java": 471401,
+      "Java": 471909,
       "HTML": 123022,
       "JavaScript": 3374,
       "CSS": 8578,
@@ -26,7 +26,7 @@
       "Mako": "#7e858d",
       "Jupyter Notebook": "#DA5B0B"
     },
-    "total": 1296384
+    "total": 1296892
   },
   "pr": {
     "count": 113,
@@ -2252,6 +2252,18 @@
         "weekday": 4,
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-11",
+        "weekday": 5,
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-12",
+        "weekday": 6,
+        "count": 0,
+        "level": 0
       }
     ],
     "streak": {
@@ -2260,5 +2272,5 @@
     "average": "2.02",
     "max": 48
   },
-  "fetched_at": "2026-12-10T18:45:10+09:00"
+  "fetched_at": "2026-12-12T20:12:45+09:00"
 }
