@@ -40,48 +40,6 @@
   "calendar": {
     "days": [
       {
-        "date": "2025-12-07",
-        "weekday": 0,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-08",
-        "weekday": 1,
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-09",
-        "weekday": 2,
-        "count": 4,
-        "level": 1
-      },
-      {
-        "date": "2025-12-10",
-        "weekday": 3,
-        "count": 7,
-        "level": 1
-      },
-      {
-        "date": "2025-12-11",
-        "weekday": 4,
-        "count": 3,
-        "level": 1
-      },
-      {
-        "date": "2025-12-12",
-        "weekday": 5,
-        "count": 4,
-        "level": 1
-      },
-      {
-        "date": "2025-12-13",
-        "weekday": 6,
-        "count": 0,
-        "level": 0
-      },
-      {
         "date": "2025-12-14",
         "weekday": 0,
         "count": 0,
@@ -2264,13 +2222,19 @@
         "weekday": 6,
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-13",
+        "weekday": 0,
+        "count": 0,
+        "level": 0
       }
     ],
     "streak": {
       "max": 13
     },
-    "average": "2.02",
+    "average": "2.00",
     "max": 48
   },
-  "fetched_at": "2026-12-12T20:12:45+09:00"
+  "fetched_at": "2026-12-13T18:08:52+09:00"
 }
