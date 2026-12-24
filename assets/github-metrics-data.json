@@ -3,16 +3,17 @@
   "user": "rladntlr",
   "languages": {
     "stats": {
-      "Python": 368155,
+      "Python": 374088,
       "C++": 144273,
-      "Java": 471909,
-      "HTML": 123022,
-      "JavaScript": 3374,
-      "CSS": 8578,
+      "Java": 2607517,
+      "HTML": 123946,
+      "JavaScript": 100836,
+      "CSS": 59051,
       "Shell": 101,
       "Dockerfile": 122,
       "Mako": 494,
-      "Jupyter Notebook": 176864
+      "Jupyter Notebook": 176864,
+      "Vue": 408203
     },
     "colors": {
       "Python": "#3572A5",
@@ -24,9 +25,10 @@
       "Shell": "#89e051",
       "Dockerfile": "#384d54",
       "Mako": "#7e858d",
-      "Jupyter Notebook": "#DA5B0B"
+      "Jupyter Notebook": "#DA5B0B",
+      "Vue": "#41b883"
     },
-    "total": 1296892
+    "total": 3995495
   },
   "pr": {
     "count": 113,
@@ -2166,8 +2168,8 @@
       {
         "date": "2026-12-10",
         "weekday": 4,
-        "count": 0,
-        "level": 0
+        "count": 1,
+        "level": 1
       },
       {
         "date": "2026-12-11",
@@ -2190,20 +2192,20 @@
       {
         "date": "2026-12-14",
         "weekday": 1,
-        "count": 0,
-        "level": 0
+        "count": 13,
+        "level": 2
       },
       {
         "date": "2026-12-15",
         "weekday": 2,
-        "count": 0,
-        "level": 0
+        "count": 31,
+        "level": 4
       },
       {
         "date": "2026-12-16",
         "weekday": 3,
-        "count": 0,
-        "level": 0
+        "count": 7,
+        "level": 1
       },
       {
         "date": "2026-12-17",
@@ -2214,20 +2216,20 @@
       {
         "date": "2026-12-18",
         "weekday": 5,
-        "count": 0,
-        "level": 0
+        "count": 6,
+        "level": 1
       },
       {
         "date": "2026-12-19",
         "weekday": 6,
-        "count": 0,
-        "level": 0
+        "count": 2,
+        "level": 1
       },
       {
         "date": "2026-12-20",
         "weekday": 0,
-        "count": 0,
-        "level": 0
+        "count": 6,
+        "level": 1
       },
       {
         "date": "2026-12-21",
@@ -2238,21 +2240,27 @@
       {
         "date": "2026-12-22",
         "weekday": 2,
-        "count": 0,
-        "level": 0
+        "count": 30,
+        "level": 4
       },
       {
         "date": "2026-12-23",
         "weekday": 3,
-        "count": 0,
-        "level": 0
+        "count": 15,
+        "level": 2
+      },
+      {
+        "date": "2026-12-24",
+        "weekday": 4,
+        "count": 1,
+        "level": 1
       }
     ],
     "streak": {
       "max": 13
     },
-    "average": "1.96",
+    "average": "2.26",
     "max": 48
   },
-  "fetched_at": "2026-12-23T10:27:34+09:00"
+  "fetched_at": "2026-12-24T10:32:01+09:00"
 }
